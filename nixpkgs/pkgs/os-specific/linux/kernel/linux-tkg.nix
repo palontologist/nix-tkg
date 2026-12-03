@@ -17,9 +17,9 @@ let
     # BORE scheduler + linux-tkg glitched CFS patches (recent kernels)
     bore = {
       kernelVersion = "6.18.2";
-      kernelHash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="; # replace with real hash
-      tkgRev = "0232433"; # replace with pinned linux-tkg commit
-      tkgHash = "sha256-BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB="; # replace with real hash
+      kernelHash = "sha256-VYxrurdJSSs0+Zgn/oB7ADmnRGk8IdOn4Ds6SO2quWo=";
+      tkgRev = "0232433f9cdb7aa757fc238a83acd14377e4ff30";
+      tkgHash = "sha256-VvXXzIsVBcYsB++w3TbiuzhtGtVebuu6XfZ0ZDcmdV4=";
       presetPatches = [
         "0001-bore.patch"
         "0003-glitched-cfs.patch"
@@ -30,7 +30,7 @@ let
     # EEVDF with linux-tkg glitched additions (recent kernels)
     eevdf = {
       kernelVersion = "6.18.2";
-      kernelHash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="; # replace with real hash
+      kernelHash = "sha256-VYxrurdJSSs0+Zgn/oB7ADmnRGk8IdOn4Ds6SO2quWo=";
       tkgRev = "0232433";
       tkgHash = "sha256-BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=";
       presetPatches = [
