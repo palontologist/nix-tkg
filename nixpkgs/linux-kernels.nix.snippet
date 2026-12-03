@@ -1,0 +1,15 @@
+# Draft wiring for nixpkgs pkgs/top-level/linux-kernels.nix
+# Add near other kernel definitions:
+
+        linux_tkg_bore = callPackage ../os-specific/linux/kernel/linux-tkg.nix {
+          variant = "bore";
+        };
+
+        linux_tkg_eevdf = callPackage ../os-specific/linux/kernel/linux-tkg.nix {
+          variant = "eevdf";
+        };
+
+# And expose packagesFor entries, e.g.:
+
+      linux_tkg_bore = recurseIntoAttrs (packagesFor kernels.linux_tkg_bore);
+      linux_tkg_eevdf = recurseIntoAttrs (packagesFor kernels.linux_tkg_eevdf);
